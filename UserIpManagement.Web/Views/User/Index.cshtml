@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "User Listing";
+}
+
+<h2 class="mb-4">Listing Form</h2>
+
+<table class="table table-bordered" id="userListTable">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Birthdate</th>
+            <th>Allowed IPs</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="~/js/user.js" ></script>
+
+<script>
+    loadUsersForList();
+</script>

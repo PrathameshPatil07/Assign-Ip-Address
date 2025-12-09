@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.web\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|solutionrelative:useripmanagement.web\\views\\user\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.web\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|solutionrelative:useripmanagement.web\\wwwroot\\js\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.web\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|solutionrelative:useripmanagement.web\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\services\\implementations\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\dtos\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\dtos\\useripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\dtos\\useripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\dtos\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\dtos\\usercreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.web\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|solutionrelative:useripmanagement.web\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.web\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEDA8F54-56CC-40C2-868F-5D749A86012B}|UserIpManagement.Web\\UserIpManagement.Web.csproj|solutionrelative:useripmanagement.web\\views\\user\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\models\\userip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\models\\userip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\services\\implementations\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\services\\implementations\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|d:\\.net project\\tasks\\useripmanagement\\useripmanagement\\useripmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74B0592B-21F8-4245-96A9-F708B1BAE4D4}|UserIpManagement.API\\UserIpManagement.API.csproj|solutionrelative:useripmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Services\\Implementations\\UserService.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Services\\Implementations\\UserService.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Services\\Implementations\\UserService.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Services\\Implementations\\UserService.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAiwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:20:49.388Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "user.js",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\wwwroot\\js\\user.js",
+              "RelativeDocumentMoniker": "UserIpManagement.Web\\wwwroot\\js\\user.js",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\wwwroot\\js\\user.js",
+              "RelativeToolTip": "UserIpManagement.Web\\wwwroot\\js\\user.js",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAwCAAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-24T10:38:44.317Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\appsettings.json",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\appsettings.json",
+              "RelativeToolTip": "UserIpManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T04:52:23.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwKUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:18:34.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Create.cshtml",
+              "RelativeDocumentMoniker": "UserIpManagement.Web\\Views\\User\\Create.cshtml",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Create.cshtml",
+              "RelativeToolTip": "UserIpManagement.Web\\Views\\User\\Create.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwDYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T10:17:13.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserUpdateDTO.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserUpdateDTO.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\DTOs\\UserUpdateDTO.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserUpdateDTO.cs",
+              "RelativeToolTip": "UserIpManagement.API\\DTOs\\UserUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:44:09.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserIpManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T10:03:42.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAcwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:25:31.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "UserIpManagement.Web\\Views\\User\\Edit.cshtml",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "UserIpManagement.Web\\Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwCsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T11:50:00.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserCreateDTO.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserCreateDTO.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\DTOs\\UserCreateDTO.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserCreateDTO.cs",
+              "RelativeToolTip": "UserIpManagement.API\\DTOs\\UserCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:44:56.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserIPDTO.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserIPDTO.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\DTOs\\UserIPDTO.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\DTOs\\UserIPDTO.cs",
+              "RelativeToolTip": "UserIpManagement.API\\DTOs\\UserIPDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T05:44:59.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Delete.cshtml",
+              "RelativeDocumentMoniker": "UserIpManagement.Web\\Views\\User\\Delete.cshtml",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Delete.cshtml",
+              "RelativeToolTip": "UserIpManagement.Web\\Views\\User\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-25T05:00:19.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "UserIpManagement.Web\\Views\\User\\Index.cshtml",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.Web\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "UserIpManagement.Web\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T12:12:35.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Services\\Implementations\\PasswordService.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Services\\Implementations\\PasswordService.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Services\\Implementations\\PasswordService.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Services\\Implementations\\PasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:20:47.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserIp.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Models\\UserIp.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Models\\UserIp.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Models\\UserIp.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Models\\UserIp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:32:00.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "UserIpManagement.API\\Program.cs",
+              "ToolTip": "D:\\.net project\\Tasks\\UserIpManagement\\UserIpManagement\\UserIpManagement.API\\Program.cs",
+              "RelativeToolTip": "UserIpManagement.API\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T10:04:40.675Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

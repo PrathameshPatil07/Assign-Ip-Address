@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "UserIpManagement.API\\UserIpManagement.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "UserIpManagement.Web\\UserIpManagement.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
